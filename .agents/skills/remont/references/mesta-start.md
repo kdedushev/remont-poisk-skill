@@ -1,40 +1,24 @@
-# Площадки для поиска по ремонту
+# Стартовые площадки для поиска по ремонту
 
-Пометки доступа: **открыто** · **нужен вход** (через встроенный браузер Antigravity) · **баллы** (не тратить без «да» мастера).
-Пометка входа ставится **только** у площадок со входом: `[ ]` мастер ещё не входил · `[✓]` мастер вошёл в браузере.
+Пометка `[ ]` / `[✓]` ставится только там, где нужен вход мастера во встроенном браузере Antigravity.
 
 ## Китай (телефоны, микропайка, ноутбуки, платы)
-- **ChinaFix / 迅维网** — `https://www.chinafix.com` | iPhone, Android, ноутбуки, материнки | тексты тем часто открыты через поиск; HD-фото и вложения: нужен вход / баллы | `[ ]` | Для иностранцев есть бесплатная регистрация через почту админа (`https://www.chinafix.com/plugin.php?id=safety:account`, `xwkf@chinafix.com.cn`). Англоязычная витрина: `https://www.chinafix.tech`.
-- **Bilibili** — `https://www.bilibili.com` | микропайка, платы, видео и статьи `bilibili.com/opus/...` | поиск и статьи часто открыты; субтитры и автосводка: нужен вход | `[ ]` | Искать не только видео, но и иллюстрированные статьи (`opus`).
-- **Xiaohongshu (小红书)** — `https://www.xiaohongshu.com` | короткие свежие кейсы «симптом → элемент» | нужен вход | `[ ]` | Одна мастерская часто дублирует один ремонт на 5 китайских площадок — считать за одно свидетельство.
+- **ChinaFix / 迅维网** (`chinafix.com`, англ. `chinafix.tech`) — iPhone, Android, ноуты, материнки; тексты часто открыты через поиск, HD-фото/вложения: вход и баллы `[ ]`. Бесплатная регистрация для иностранцев: `chinafix.com/plugin.php?id=safety:account` (`xwkf@chinafix.com.cn`).
+- **Bilibili** (`bilibili.com`) — видеоразборы и иллюстрированные статьи `bilibili.com/opus/...`; поиск и статьи открыты, субтитры/сводка: вход `[ ]`.
+- **Xiaohongshu / 小红书** (`xiaohongshu.com`) — короткие свежие кейсы «симптом → элемент»; нужен вход `[ ]`.
 
-## Индия и Юго-Восточная Азия (видеоразборы, Android, iPhone, солюшки)
-- **YouTube (хинди / хинглиш / английский)** — `https://www.youtube.com` | диагностика по ЛБП, dead phone solution, пайка (каналы вроде Big Mobile Repair, Kamlesh Repairing, Majid Goraya, A to Z Mobile Repairing, VCC Board Repairs, iPad Rehab, NorthridgeFix, Sorin / Electronics Repair School) | открыто, вход не нужен (субтитры есть не у всех роликов) | Всегда давать точный таймкод к прибору/кадру.
-- **GSM-Forum (GSMHosting)** — `https://forum.gsmhosting.com/vbb/` | Android/iPhone, `charging ways`, `backlight ways`, прошивки | через поиск/браузер; вложения: нужен вход | `[ ]`
-- **Martview-Forum** — `https://www.martview-forum.com` | мобильные решения, дампы, аппаратные фиксы | темы открыты; вложения: нужен вход | `[ ]`
-- **VietITPro (Вьетнам)** — `https://www.vietitpro.vn` | разборы схем по номерам плат iPhone/Android | часть статей открыта; вопросы с фото: нужен вход | `[ ]`
+## Индия и ЮВА
+- **YouTube** (`youtube.com`) — хинди/хинглиш/англ. ремонты по ЛБП и пайке (Big Mobile Repair, Kamlesh Repairing, Majid Goraya, A to Z Mobile Repairing, VCC Board Repairs, iPad Rehab, NorthridgeFix, Electronics Repair School); открыто.
+- **GSM-Forum** (`forum.gsmhosting.com/vbb/`) и **Martview** (`martview-forum.com`) — `charging/backlight ways`, дампы, решения; вложения: вход `[ ]`.
+- **VietITPro** (`vietitpro.vn`) — разборы схем по номерам плат; часть открыта, фото в вопросах: вход `[ ]`.
 
-## Запад (Apple, платы, ноутбуки, общая электроника)
-- **Repair.wiki** — `https://repair.wiki` | типовые поломки iPhone/MacBook/консолей, разбор `panic-full` | открыто через поиск/браузер, вход не нужен
-- **Logi.wiki** — `https://logi.wiki` | платы MacBook / Apple | открыто, вход не нужен
-- **iFixit и Answers** — `https://www.ifixit.com` | разборка, партномера, споры мастеров, открытый API `/api/2.0/` | открыто, вход не нужен
-- **Badcaps** — `https://www.badcaps.net/forum/` | ноутбуки, материнки, БП, мониторы, ТВ | темы через поиск/браузер; вложения: нужен вход | `[ ]`
-- **iPad Rehab и REWA** — `https://www.ipadrehab.com` · `https://www.rewa.tech` | микропайка iPhone, логи перезагрузок | открыто, вход не нужен
-- **Reddit** — `https://www.reddit.com` (`r/mobilerepair`, `r/microsoldering`, `r/ElectronicsRepair`, `r/consolerepair`) | живые свежие ветки | через веб-поиск или браузер (вход при блокировке) | `[ ]`
+## Запад и СНГ
+- **Repair.wiki** (`repair.wiki`), **Logi.wiki** (`logi.wiki`), **iFixit** (`ifixit.com`, открытый API `/api/2.0/`), **iPad Rehab** (`ipadrehab.com`), **REWA** (`rewa.tech`), **support.apple.com** — открыты.
+- **Badcaps** (`badcaps.net/forum/` — ноуты, БП, платы, ТВ) и **Reddit** (`r/mobilerepair`, `r/microsoldering`, `r/ElectronicsRepair`) — через поиск/браузер, вложения: вход `[ ]`.
+- **GSMForum** (`gsmforum.ru` — телефоны, итоги в конце веток), **VLab** (`vlab.su` — ноуты, материнки, BIOS; вложения за баллы), **Mobile-Files** (`mobile-files.com`), **4PDA** (`4pda.to/forum/`, антибот), **Remont-Aud** (`remont-aud.net` — ТВ, БП, дампы; баллы) — темы читаются, вложения: вход `[ ]`.
 
-## СНГ (телефоны, ноутбуки, материнки, бытовая электроника)
-- **GSMForum** — `https://gsmforum.ru` | телефоны, реальные итоги в конце веток | темы открыты; вложения: нужен вход | `[ ]`
-- **VLab** — `https://vlab.su` | ноутбуки, материнские платы ПК, BIOS, схемы | темы открыты; вложения: нужен вход / баллы | `[ ]`
-- **Mobile-Files** — `https://mobile-files.com` | телефоны, аппаратный и программный ремонт | темы открыты; вложения: нужен вход | `[ ]`
-- **4PDA** — `https://4pda.to/forum/` | модели телефонов, типовые болячки | через поиск/браузер (антибот); вложения: нужен вход | `[ ]`
-- **Remont-Aud** — `https://remont-aud.net` | ТВ, блоки питания, ноутбуки, дампы | темы открыты; вложения: нужен вход / баллы | `[ ]`
+## Справочники и редкая техника («другие места»)
+- **TI Part Lookup** (`ti.com/packaging/docs/partlookup.tsp`), **SMD-маркировки** (`smd.yooneed.one`, `s-manuals.com/smd`), **Elektrotanya** (`elektrotanya.com` — сервисные мануалы по шасси), **FCC ID** (`fccid.io` — внутренние фото плат).
 
-## Справочники микросхем, схем и редкой техники («другие места»)
-- **Поиск маркировок TI** — `https://www.ti.com/packaging/docs/partlookup.tsp` | точное опознание чипов Texas Instruments и даташиты | открыто, вход не нужен
-- **SMD-маркировки** — `https://smd.yooneed.one` · `https://www.s-manuals.com/smd` | расшифровка 2–5 символьных кодов на корпусе | открыто, вход не нужен
-- **Elektrotanya** — `https://elektrotanya.com` | бесплатные сервисные мануалы по ТВ, аудио, бытовой технике, шасси | открыто через поиск/браузер, вход не нужен
-- **FCC ID** — `https://fccid.io` | внутренние фото плат и маркировки чипов редких устройств | открыто, вход не нужен
-- **Официальные руководства Apple** — `https://support.apple.com` | точные ревизии и совместимость модулей | открыто, вход не нужен
-
-## Кандидаты (найдены поиском, пока не проверены в постоянной работе)
-- *(Сюда агент сам дописывает удачные новые сайты и каналы с пометкой, для какой техники они пригодились.)*
+## Кандидаты
+- *(Сюда агент сам дописывает удачные новые площадки с пометкой, для какой техники они пригодились.)*
